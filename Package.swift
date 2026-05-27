@@ -29,10 +29,9 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LibXray",
-            // ⚠️ ЗАМЕНИ <USER> на свой GitHub-логин (или org) перед первым push'ем.
             // Для обновления версии — поменяй tag'и в URL (`1.0.0` → `1.0.1`)
             // и checksum пересчитай: `swift package compute-checksum LibXray.xcframework.zip`.
-            url: "https://github.com/<USER>/LibXrayBinary/releases/download/1.0.0/LibXray.xcframework.zip",
+            url: "https://github.com/TST-TEAM-APPS/LibXrayBinary/releases/download/1.0.0/LibXray.xcframework.zip",
             checksum: "9af1078dbc66d3be7e5b3bce8d3a4b3e59f02611a6773aa6ba63e7275ed8b525"
         )
     ]
