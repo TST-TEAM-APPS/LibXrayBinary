@@ -4,7 +4,3 @@
 *.xcodeproj
 *.xcworkspace
 xcuserdata/
-
-# Don't commit the xcframework or zip — they go in GitHub Releases.
-LibXray.xcframework/
-LibXray.xcframework.zip
